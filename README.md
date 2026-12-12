@@ -3,7 +3,7 @@
 </p>
 
 - 👋 Hi, I’m @kampanosg
-- 👀 I’m interested in Go, Rust & Software Infrastructure
-- 📚 I’m reading [Shroud](https://amzn.eu/d/h10Ffio) by Adrian Tchaikovsky
+- 👀 I’m interested in Go, CLIs and building scaleable software
+- 📚 I’m reading [Hyperion]([https://amzn.eu/d/h10Ffio](https://www.amazon.co.uk/Hyperion-Cantos-Book-1-ebook/dp/B0043M6780)) by Dan Simmons
 - 🏎️ I’m GoKarting on the weekends ([YouTube](https://youtu.be/SMDz30XbHNY))
 - 📫 Reach me at [LinkedIn](https://uk.linkedin.com/in/kampanosg)
